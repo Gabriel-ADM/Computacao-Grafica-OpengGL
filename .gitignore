@@ -1,0 +1,18 @@
+# Ignore common compiled executables and typical build output directories
+
+# Common executable names/extensions
+a.out
+*.out
+*.exe
+*.elf
+*.bin
+
+# Common build/output directories (where executables typically end up)
+bin/
+build/
+dist/
+target/
+obj/
+Debug/
+Release/
+compileds/
